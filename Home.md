@@ -13,3 +13,6 @@ In the future, we plan to improve the project by adding a second float sensor th
 Our project makes use of a range of cutting-edge technologies to ensure that our water replenishment system for birds is as effective and efficient as possible. These technologies include LoraWAN, Arduino, and TTN cloud, which work together to manage various sensors, including a temperature sensor, float sensor, pump,and tilt sensor.
 
 In addition, we have also utilized software tools such as Flask and Python to create a custom web application that enables users to remotely monitor and manage the system. To create the user interface, we employed a range of web development technologies, including HTML, CSS, and JavaScript.
+
+# Group work
+For this project, we were able to bring together our skills in development and electronics. We divided the work into several parts: electronics, including component connection and soldering, front-end development using HTML/CSS, back-end development using Python and Flask, and Arduino programming.
